@@ -267,7 +267,7 @@
   @keyframes heartPop{0%{transform:scale(.4);opacity:0;}70%{transform:scale(1.06);opacity:1;}100%{transform:scale(1);}}
 
   #battleScreen{padding-top:4.5rem;}
-  #rewardScreen{justify-content:flex-start;padding-top:calc(2.3rem + env(safe-area-inset-top,0px));}
+  #rewardScreen{justify-content:flex-start;padding-top:env(safe-area-inset-top,0px);overflow-y:auto;}
   .battle-stage{width:min(420px,90vw);padding:1.6rem;text-align:center;}
   .boss-name{color:var(--pink);font-size:.85rem;margin-bottom:.8rem;}
   .boss-sprite-img{width:150px;height:auto;margin-bottom:.8rem;filter:drop-shadow(3px 3px 0 var(--outline));
